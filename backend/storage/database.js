@@ -11,6 +11,7 @@ const db = new Database("data/amris.db");
 // Create documents table
 db.exec(`
     CREATE TABLE IF NOT EXISTS documents (
+    
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         url TEXT UNIQUE NOT NULL,
         title TEXT,
