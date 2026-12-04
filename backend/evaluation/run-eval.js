@@ -61,12 +61,20 @@ for (const [name, ranker] of Object.entries(RANKERS)) {
     times.push(performance.now() - start);
 
     unjudged += urls.slice(0, 10).filter((u) => !judged.has(u)).length;
+
     const score = precisionAtK(urls, relevant, 5);
+    const rrScore = reciprocalRank(urls, relevant);
+
     p5.push(score);
     p10.push(precisionAtK(urls, relevant, 10));
     r10.push(recallAtK(urls, relevant, 10));
-    rr.push(reciprocalRank(urls, relevant));
-    perQuery[name].push({ query: entry.query, p5: score });
+    rr.push(rrScore);
+    perQuery[name].push({
+      query: entry.query,
+      p5: score,
+      rr: rrScore,
+      hasRelevant: relevant.size > 0,
+    });
   }
 
   rows.push({
@@ -84,11 +92,17 @@ for (const [name, ranker] of Object.entries(RANKERS)) {
 console.log(`\nQueries evaluated: ${gold.length}\n`);
 console.table(rows);
 
-console.log("\nWorst 5 queries per ranker (by P@5):");
+// Worst queries by reciprocal rank (1 = first relevant result is at rank 1,
+// 0 = no relevant result found). Queries with no relevant pages at all
+// (like nonsense queries) are skipped, because no ranker can score on them.
+console.log("\nWorst 5 queries per ranker (by reciprocal rank):");
 for (const [name, list] of Object.entries(perQuery)) {
   console.log(`\n${name}`);
-  [...list].sort((a, b) => a.p5 - b.p5).slice(0, 5)
-    .forEach((q) => console.log(`  ${q.p5.toFixed(2)}  ${q.query}`));
+  list
+    .filter((q) => q.hasRelevant)
+    .sort((a, b) => a.rr - b.rr)
+    .slice(0, 5)
+    .forEach((q) => console.log(`  RR ${q.rr.toFixed(2)}  ${q.query}`));
 }
 
 if (process.argv.includes("--write")) {
