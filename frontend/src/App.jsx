@@ -49,6 +49,7 @@ export default function App() {
             {result.title || result.url}
           </a>
           <div style={{ color: "green", fontSize: 13 }}>{result.url}</div>
+          <p style={{ margin: "4px 0", fontSize: 14, color: "#444" }}>{result.snippet}</p>
         </div>
       ))}
     </main>
