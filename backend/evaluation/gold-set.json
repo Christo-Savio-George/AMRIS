@@ -1,0 +1,1551 @@
+[
+  {
+    "query": "list comprehension",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "dictionary",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib2.html",
+        "title": "11. Brief tour of the standard library — part II — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/index.html",
+        "title": "What’s New in Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/http.cookies.html",
+        "title": "http.cookies — HTTP state management — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "for loop",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/introduction.html",
+        "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib2.html",
+        "title": "11. Brief tour of the standard library — part II — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/asyncio.html",
+        "title": "asyncio — Asynchronous I/O — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/profiling.sampling.html",
+        "title": "profiling.sampling — Statistical profiler — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/using/configure.html",
+        "title": "3. Configure Python — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "while loop",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/introduction.html",
+        "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib2.html",
+        "title": "11. Brief tour of the standard library — part II — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/profiling.sampling.html",
+        "title": "profiling.sampling — Statistical profiler — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "lambda",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "exceptions",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/appetite.html",
+        "title": "1. Whetting Your Appetite — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/index.html",
+        "title": "Python built-ins reference — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/index.html",
+        "title": "The Python Language Reference — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/c-api/index.html",
+        "title": "Python/C API reference manual — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/errors.html",
+        "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/appendix.html",
+        "title": "16. Appendix — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/exceptions.html",
+        "title": "Built-in Exceptions — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/profiling.sampling.html",
+        "title": "profiling.sampling — Statistical profiler — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "classes",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/appetite.html",
+        "title": "1. Whetting Your Appetite — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/index.html",
+        "title": "Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/index.html",
+        "title": "Python built-ins reference — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/index.html",
+        "title": "The Python standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/c-api/index.html",
+        "title": "Python/C API reference manual — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/exceptions.html",
+        "title": "Built-in Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "inheritance",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "modules import",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/index.html",
+        "title": "The Python standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/index.html",
+        "title": "The Python Language Reference — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/interpreter.html",
+        "title": "2. Using the Python Interpreter — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/modules.html",
+        "title": "6. Modules — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/errors.html",
+        "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib.html",
+        "title": "10. Brief tour of the standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/index.html",
+        "title": "What’s New in Python — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "string formatting",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/c-api/index.html",
+        "title": "Python/C API reference manual — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/introduction.html",
+        "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib.html",
+        "title": "10. Brief tour of the standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib2.html",
+        "title": "11. Brief tour of the standard library — part II — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+        "title": "15. Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/index.html",
+        "title": "What’s New in Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "file reading and writing",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/index.html",
+        "title": "The Python standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib.html",
+        "title": "10. Brief tour of the standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/gzip.html",
+        "title": "gzip — Support for gzip files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/zipfile.html",
+        "title": "zipfile — Work with ZIP archives — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 1
+      }
+    ]
+  },
+  {
+    "query": "slicing",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/introduction.html",
+        "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "tuples",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/socket.html",
+        "title": "socket — Low-level networking interface — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/imaplib.html",
+        "title": "imaplib — IMAP4 protocol client — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "sets",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib.html",
+        "title": "10. Brief tour of the standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/zipfile.html",
+        "title": "zipfile — Work with ZIP archives — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/socket.html",
+        "title": "socket — Low-level networking interface — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/imaplib.html",
+        "title": "imaplib — IMAP4 protocol client — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/exceptions.html",
+        "title": "Built-in Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/zoneinfo.html",
+        "title": "zoneinfo — IANA time zone support — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "default arguments",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/c-api/index.html",
+        "title": "Python/C API reference manual — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/interpreter.html",
+        "title": "2. Using the Python Interpreter — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/modules.html",
+        "title": "6. Modules — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/http.cookiejar.html",
+        "title": "http.cookiejar — Cookie handling for HTTP clients — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/socket.html",
+        "title": "socket — Low-level networking interface — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/exceptions.html",
+        "title": "Built-in Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "iterators",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/index.html",
+        "title": "The Python standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/index.html",
+        "title": "What’s New in Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "generators",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/index.html",
+        "title": "What’s New in Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/profiling.sampling.html",
+        "title": "profiling.sampling — Statistical profiler — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "how to read a file",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/tutorial/index.html",
+        "title": "The Python Tutorial — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/appetite.html",
+        "title": "1. Whetting Your Appetite — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/index.html",
+        "title": "The Python standard library — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/interpreter.html",
+        "title": "2. Using the Python Interpreter — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/introduction.html",
+        "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/modules.html",
+        "title": "6. Modules — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/zipfile.html",
+        "title": "zipfile — Work with ZIP archives — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/library/gzip.html",
+        "title": "gzip — Support for gzip files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/zoneinfo.html",
+        "title": "zoneinfo — IANA time zone support — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/appendix.html",
+        "title": "16. Appendix — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "how to handle exceptions",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/errors.html",
+        "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/socket.html",
+        "title": "socket — Low-level networking interface — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/zoneinfo.html",
+        "title": "zoneinfo — IANA time zone support — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/exceptions.html",
+        "title": "Built-in Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "how to define a function",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/modules.html",
+        "title": "6. Modules — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/errors.html",
+        "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/http.cookiejar.html",
+        "title": "http.cookiejar — Cookie handling for HTTP clients — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/exceptions.html",
+        "title": "Built-in Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/using/configure.html",
+        "title": "3. Configure Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "difference between list and tuple",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "title": "5. Data Structures — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/modules.html",
+        "title": "6. Modules — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/exceptions.html",
+        "title": "Built-in Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "how to create a virtual environment",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/venv.html",
+        "title": "12. Virtual Environments and Packages — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/reference/datamodel.html",
+        "title": "3. Data model — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "f-string",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/py-modindex.html",
+        "title": "Python Module Index — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/glossary.html",
+        "title": "Glossary — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/introduction.html",
+        "title": "3. An Informal Introduction to Python — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/controlflow.html",
+        "title": "4. More Control Flow Tools — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+        "title": "7. Input and output — Python 3.15.2 documentation",
+        "relevant": 1
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/errors.html",
+        "title": "8. Errors and Exceptions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/tutorial/stdlib2.html",
+        "title": "11. Brief tour of the standard library — part II — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/contents.html",
+        "title": "Python Documentation contents — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/stdtypes.html",
+        "title": "Built-in Types — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/builtins/functions.html",
+        "title": "Built-in functions — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/2.0.html",
+        "title": "What’s New in Python 2.0 — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "zzzxqv nonsense query",
+    "results": [
+      {
+        "url": "https://docs.python.org/3/library/urllib.request.html",
+        "title": "urllib.request — Extensible library for opening URLs — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/whatsnew/changelog.html",
+        "title": "Changelog — Python 3.15.2 documentation",
+        "relevant": 0
+      },
+      {
+        "url": "https://docs.python.org/3/library/tarfile.html",
+        "title": "tarfile — Read and write tar archive files — Python 3.15.2 documentation",
+        "relevant": 0
+      }
+    ]
+  },
+  {
+    "query": "the and of",
+    "results": []
+  }
+]

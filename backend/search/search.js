@@ -1,3 +1,4 @@
+import { makeSnippet } from "./snippet.js";
 import Database from "better-sqlite3";
 import * as tokenizerModule from "../text/tokenizer.js";
 import { processQuery } from "./query-processor.js";
@@ -48,10 +49,11 @@ export function search(query, limit = 10) {
   return results
     .sort(([, a], [, b]) => b - a)
     .slice(0, limit)
-    .map(([id, score]) => ({
+        .map(([id, score]) => ({
       title: documents[id].title,
       url: documents[id].url,
       score: Number(score.toFixed(3)),
+      snippet: makeSnippet(documents[id].searchText, words),
     }));
 }
 
