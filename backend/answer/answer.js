@@ -2,6 +2,7 @@ import Database from "better-sqlite3";
 import { search } from "../search/search.js";
 import { processQuery } from "../search/query-processor.js";
 import { makeSnippet } from "../search/snippet.js";
+import "dotenv/config";
 
 const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash";
 const db = new Database("data/amris.db", { readonly: true });
