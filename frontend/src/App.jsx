@@ -1,38 +1,48 @@
 import { useState } from "react";
+import "./styles.css";
+
+const API = "http://localhost:3000";
+const EXAMPLES = ["What is HTML?", "Python list comprehension", "Java vs Python for DSA"];
+
+function highlight(text, query) {
+  const words = query.toLowerCase().match(/[a-z0-9]{3,}/g) ?? [];
+  if (!words.length) return text;
+  const pattern = new RegExp(`\\b(${words.join("|")})\\b`, "gi");
+  return text.split(pattern).map((part, i) => (i % 2 ? <mark key={i}>{part}</mark> : part));
+}
+
+async function getJSON(path, query) {
+  const response = await fetch(`${API}/${path}?q=${encodeURIComponent(query)}`);
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error);
+  return data;
+}
 
 export default function App() {
   const [query, setQuery] = useState("");
+  const [searched, setSearched] = useState("");
   const [results, setResults] = useState([]);
   const [message, setMessage] = useState("");
-    const [aiAnswer, setAiAnswer] = useState("");
+  const [aiAnswer, setAiAnswer] = useState("");
+  const [thinking, setThinking] = useState(false);
 
-  async function askAI(question) {
-    setAiAnswer("Thinking...");
-    try {
-      const response = await fetch(`http://localhost:3000/ask?q=${encodeURIComponent(question)}`);
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.error);
-      setAiAnswer(data.answer);
-    } catch (error) {
-      setAiAnswer(`No AI answer: ${error.message}`);
-    }
-  }
+  async function runSearch(text) {
+    if (!text.trim()) return;
 
-  async function handleSearch(event) {
-    event.preventDefault();
-    if (!query.trim()) return;
-
+    setQuery(text);
+    setSearched(text);
     setResults([]);
     setMessage("Searching...");
-    askAI(query);
+    setAiAnswer("");
+    setThinking(true);
+
+    getJSON("ask", text)
+      .then((data) => setAiAnswer(data.answer))
+      .catch((error) => setAiAnswer(`No AI answer: ${error.message}`))
+      .finally(() => setThinking(false));
 
     try {
-      const response = await fetch(
-        `http://localhost:3000/search?q=${encodeURIComponent(query)}`
-      );
-      const data = await response.json();
-      if (!response.ok) throw new Error(data.error);
-
+      const data = await getJSON("search", text);
       setResults(data.results);
       setMessage(`${data.results.length} results in ${data.timeMs} ms`);
     } catch (error) {
@@ -41,36 +51,50 @@ export default function App() {
   }
 
   return (
-    <main style={{ maxWidth: 700, margin: "40px auto", padding: 16, fontFamily: "sans-serif" }}>
-      <h1>AMRIS</h1>
+    <main className={searched ? "page" : "page home"}>
+      <h1 className="logo">AMRIS</h1>
+      <p className="tagline">Search the world of code</p>
 
-      <form onSubmit={handleSearch} style={{ display: "flex", gap: 8 }}>
+      <form
+        className="search"
+        onSubmit={(e) => {
+          e.preventDefault();
+          runSearch(query);
+        }}
+      >
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search Python docs"
+          placeholder="Ask any technical question..."
           maxLength={200}
-          style={{ flex: 1, padding: 10 }}
+          autoFocus
         />
-        <button type="submit">Search</button>
+        <button type="submit" disabled={thinking}>Search</button>
       </form>
-            {aiAnswer && (
-        <div style={{ background: "#f1f5ff", padding: 16, borderRadius: 8, marginTop: 16 }}>
-          <strong>AMRIS Answer:</strong>
-          <div style={{ whiteSpace: "pre-wrap", marginTop: 8 }}>{aiAnswer}</div>
+
+      {!searched && (
+        <div className="chips">
+          {EXAMPLES.map((example) => (
+            <button key={example} onClick={() => runSearch(example)}>{example}</button>
+          ))}
         </div>
       )}
 
-      <p>{message}</p>
+      {(thinking || aiAnswer) && (
+        <section className="answer">
+          <h2>✨ AMRIS Answer</h2>
+          {thinking ? <div className="loading">Thinking...</div> : <div>{aiAnswer}</div>}
+        </section>
+      )}
+
+      <p className="status">{message}</p>
 
       {results.map((result) => (
-        <div key={result.url} style={{ marginBottom: 20 }}>
-          <a href={result.url} target="_blank" rel="noreferrer">
-            {result.title || result.url}
-          </a>
-          <div style={{ color: "green", fontSize: 13 }}>{result.url}</div>
-          <p style={{ margin: "4px 0", fontSize: 14, color: "#444" }}>{result.snippet}</p>
-        </div>
+        <article className="result" key={result.url}>
+          <a href={result.url} target="_blank" rel="noreferrer">{result.title || result.url}</a>
+          <div className="url">{result.url}</div>
+          <p>{highlight(result.snippet ?? "", searched)}</p>
+        </article>
       ))}
     </main>
   );
