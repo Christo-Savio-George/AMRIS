@@ -4,6 +4,19 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState([]);
   const [message, setMessage] = useState("");
+    const [aiAnswer, setAiAnswer] = useState("");
+
+  async function askAI(question) {
+    setAiAnswer("Thinking...");
+    try {
+      const response = await fetch(`http://localhost:3000/ask?q=${encodeURIComponent(question)}`);
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error);
+      setAiAnswer(data.answer);
+    } catch (error) {
+      setAiAnswer(`No AI answer: ${error.message}`);
+    }
+  }
 
   async function handleSearch(event) {
     event.preventDefault();
@@ -11,6 +24,7 @@ export default function App() {
 
     setResults([]);
     setMessage("Searching...");
+    askAI(query);
 
     try {
       const response = await fetch(
@@ -40,6 +54,12 @@ export default function App() {
         />
         <button type="submit">Search</button>
       </form>
+            {aiAnswer && (
+        <div style={{ background: "#f1f5ff", padding: 16, borderRadius: 8, marginTop: 16 }}>
+          <strong>AMRIS Answer:</strong>
+          <div style={{ whiteSpace: "pre-wrap", marginTop: 8 }}>{aiAnswer}</div>
+        </div>
+      )}
 
       <p>{message}</p>
 

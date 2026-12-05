@@ -1,16 +1,25 @@
+import fs from "node:fs";
 import Database from "better-sqlite3";
 import * as cheerio from "cheerio";
 import robotsParser from "robots-parser";
 
 const START = "https://docs.python.org/3/tutorial/index.html";
 const PREFIX = "https://docs.python.org/3/";
-const MAX_PAGES = 50;
+const MAX_PAGES = 400;
 const AGENT = "AMRISBot/0.1 (student project)";
 
 const request = (url) =>
   fetch(url, { headers: { "User-Agent": AGENT }, signal: AbortSignal.timeout(10000) });
 
-const db = new Database("data/amris.db", { fileMustExist: true });
+fs.mkdirSync("data", { recursive: true });
+const db = new Database("data/amris.db");
+db.exec(`CREATE TABLE IF NOT EXISTS documents (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  url TEXT UNIQUE NOT NULL,
+  title TEXT,
+  body TEXT,
+  crawled_at DATETIME DEFAULT CURRENT_TIMESTAMP
+)`);
 
 function findTable() {
   const tables = db
